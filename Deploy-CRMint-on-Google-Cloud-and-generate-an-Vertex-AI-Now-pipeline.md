@@ -17,4 +17,4 @@ bash <(curl -Ls https://raw.githubusercontent.com/instant-bqml/crmint/master/scr
 crmint vertexai now
 ```
 
-**Congratulations, you have deployed CRMint from the Instant BQML fork!**
+**Congratulations, you have deployed CRMint from the Vertex AI Now fork!**
